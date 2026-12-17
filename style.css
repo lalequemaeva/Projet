@@ -1,0 +1,628 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Barlow", Arial, sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.6;
+  font-style: normal;
+}
+
+ul:first-of-type {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  justify-content: right;
+  gap: 48px;
+}
+
+nav.menu1 {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 40px;
+  margin-right: 15px;
+  color: #ffffff;
+}
+
+.contact {
+  background-color: #ffffff;
+  color: #000000;
+  padding: 20px 32px;
+  border-radius: 24px;
+  margin-top: -12px;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.contact:hover {
+  background-color: #70f3ff;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+img[alt="logo"] {
+  width: 170px;
+  align-self: left;
+}
+
+.entete {
+  background-image: url("images/image-header.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  display: flex;
+  flex-direction: column;
+  height: 800px;
+}
+
+.entete-contenu {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 80px;
+}
+
+.entete img[alt="logo"] {
+  width: 170px;
+}
+
+h1 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 56px;
+  line-height: 1.2;
+  color: #ffffff;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 70px;
+}
+
+.section1 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  height: 600px;
+  width: 100%;
+  gap: 0;
+}
+
+h2 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: #000000;
+  margin-left: 0;
+}
+
+h2.section1-title {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: #000000;
+  margin-right: 0;
+}
+
+.section1 .texte {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 445px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section1-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 600px;
+  gap: 0;
+}
+
+.section2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 600px;
+  gap: 0;
+}
+
+.section2-img {
+  order: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.section2 .text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 445px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.jaune {
+  border: none;
+  background-color: #ffffff;
+  padding: 20px 0;
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1.2;
+  gap: 40px;
+  text-decoration: underline;
+  text-decoration-color: #fad400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  align-self: flex-start;
+  margin-right: 0;
+}
+
+.rose {
+  border: none;
+  background-color: #ffffff;
+  padding: 20px 0;
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1.2;
+  gap: 40px;
+  text-decoration: underline;
+  text-decoration-color: #fe7867;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  align-self: flex-start;
+  margin-right: 0;
+}
+
+.section1 .texte {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  max-width: 445px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.section3 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+}
+
+.graphic-design,
+.photography {
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  padding: 48px 24px;
+  background-size: cover;
+  background-position: center;
+}
+
+.graphic-design {
+  background-image: url("images/image-graphic-design.jpg");
+  color: #25564b;
+}
+
+.photography {
+  background-image: url("images/image-photography.jpg");
+  color: #19536b;
+}
+
+.graphic-design h3,
+.photography h3 {
+  font-family: "Fraunces", serif;
+  font-size: 28px;
+  margin-bottom: 16px;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.2px;
+}
+
+.graphic-design p,
+.photography p {
+  max-width: 340px;
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 600;
+  font-family: "Barlow", sans-serif;
+  font-style: normal;
+}
+
+h6 {
+  font-family: "Fraunces", serif;
+  font-weight: 900;
+  font-size: 20px;
+  line-height: 1.2;
+  color: #a7aaad;
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 70px;
+}
+
+.testimonials {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  height: 400px;
+  padding: 0 160px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.testimonials > div {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  text-align: center;
+}
+
+.testimonials img {
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 30px;
+}
+
+.testimonials p {
+  width: 100%;
+  margin: 0;
+  text-align: center;
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.testimonials p.client-name {
+  display: block;
+  width: 100%;
+  margin: 30px 0 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #000000;
+}
+
+.client-poste {
+  font-family: "Barlow", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #a7aaad;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  gap: 0;
+  padding: 0;
+  line-height: 0;
+}
+
+.gallery img.gallery-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin: 0;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  height: 350px;
+  background-color: #25564b;
+  text-align: center;
+}
+
+footer > img {
+  width: 170px;
+  align-self: center;
+}
+
+.menu2,
+.social {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu2 ul {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+}
+
+footer a {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.social {
+  gap: 30px;
+}
+
+.social img {
+  width: 24px;
+  height: 24px;
+}
+
+a {
+  color: #44a791;
+  text-decoration: none;
+}
+
+/* Responsive layout */
+@media (min-width: 1200px) {
+  .entete,
+  .section1,
+  .section2,
+  .section3,
+  .testimonials,
+  footer {
+    width: 100%;
+  }
+
+  .entete {
+    min-height: 800px;
+  }
+}
+
+/* The mobile layout starts early enough to remain stable while resizing. */
+@media (max-width: 900px) {
+  body {
+    min-width: 0;
+    overflow-x: hidden;
+    font-size: 16px;
+  }
+
+  .entete {
+    height: 540px;
+    min-height: 540px;
+    background-position: center bottom;
+  }
+
+  nav.menu1 {
+    padding: 24px 20px;
+    margin-right: 0;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 16px;
+  }
+
+  nav.menu1 ul {
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+
+  nav.menu1 li {
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  nav.menu1 .contact {
+    padding: 11px 13px;
+    margin-top: 0;
+    font-size: 11px;
+  }
+
+  img[alt="logo"],
+  .entete img[alt="logo"] {
+    width: 124px;
+    min-width: 124px;
+    flex: 0 0 124px;
+  }
+
+  .entete-contenu {
+    gap: 54px;
+    padding: 0 20px;
+  }
+
+  h1 {
+    max-width: 330px;
+    margin-top: 34px;
+    font-size: 38px;
+    line-height: 1.15;
+    letter-spacing: 5px;
+  }
+
+  .section1,
+  .section2,
+  .section3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    height: auto;
+  }
+
+  .section1 .texte,
+  .section2 .text {
+    max-width: none;
+    min-height: 430px;
+    padding: clamp(56px, 14vw, 72px) clamp(24px, 8vw, 40px);
+    gap: clamp(20px, 6vw, 28px);
+    justify-content: center;
+  }
+
+  .section1-img,
+  .section2-img {
+    order: 0;
+    width: 100%;
+    height: 310px;
+  }
+
+  h2,
+  h2.section1-title {
+    font-size: 30px;
+  }
+
+  .section1 p,
+  .section2 p {
+    line-height: 1.7;
+  }
+
+  .jaune,
+  .rose {
+    padding: 12px 0;
+  }
+
+  .graphic-design,
+  .photography {
+    min-height: 540px;
+    padding: 48px 24px;
+  }
+
+  .graphic-design h3,
+  .photography h3 {
+    font-size: 26px;
+  }
+
+  h6 {
+    margin: 64px 20px 48px;
+    font-size: 16px;
+    letter-spacing: 4px;
+  }
+
+  .testimonials {
+    height: auto;
+    padding: 0 28px;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  .testimonials > div {
+    flex: none;
+  }
+
+  .testimonials img {
+    margin-bottom: 20px;
+  }
+
+  .testimonials p {
+    line-height: 1.65;
+  }
+
+  .testimonials p.client-name {
+    margin-top: 20px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  footer {
+    height: 350px;
+    gap: 28px;
+    padding: 40px 20px;
+  }
+
+  footer > img {
+    width: 150px;
+  }
+
+  .menu2 ul {
+    gap: 22px;
+    flex-wrap: wrap;
+  }
+
+  footer a {
+    font-size: 16px;
+  }
+
+  .social {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 430px) {
+  nav.menu1 {
+    padding-inline: 16px;
+    gap: 8px;
+  }
+
+  nav.menu1 ul {
+    column-gap: 6px;
+  }
+
+  nav.menu1 li {
+    font-size: 11px;
+  }
+
+  nav.menu1 .contact {
+    padding: 10px 12px;
+  }
+
+  img[alt="logo"],
+  .entete img[alt="logo"] {
+    width: clamp(88px, 29vw, 116px);
+    min-width: clamp(88px, 29vw, 116px);
+    flex-basis: clamp(88px, 29vw, 116px);
+  }
+
+  .section1 .texte,
+  .section2 .text {
+    min-height: 440px;
+    padding-inline: 24px;
+  }
+
+  .testimonials {
+    padding-inline: 24px;
+    gap: 64px;
+  }
+}
+
+@media (max-width: 380px) {
+  nav.menu1 ul {
+    flex-wrap: wrap;
+    row-gap: 6px;
+  }
+}
